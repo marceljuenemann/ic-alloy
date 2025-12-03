@@ -132,13 +132,8 @@ where
             let params = params.clone();
             let method = method.clone();
             let response_handler = response_handler.clone();
-            async move {
-                let poll_count = poll_count.clone();
-                let client = client.clone();
-                let params = params.clone();
-                let method = method.clone();
-                let response_handler = response_handler.clone();
 
+            async move {
                 let mut params = ParamsOnce::Typed(params);
                 let params = match params.get() {
                     Ok(p) => p,

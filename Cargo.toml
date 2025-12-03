@@ -120,7 +120,7 @@ tower = { version = "0.5", features = ["util"] }
 # icp
 ic-cdk = "0.19"
 candid = "0.10"
-ic-cdk-timers = "1.0.0"
+ic-cdk-timers = "1.0"
 
 # tracing
 tracing = "0.1"
